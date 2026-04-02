@@ -50,7 +50,7 @@ function Home() {
         {/* RIGHT SIDE: IMAGE */}
         <div style={{ flex: 1, display: "flex", justifyContent: "center" }}>
           <img
-            src="https://scontent.fceb9-1.fna.fbcdn.net/v/t39.30808-6/475261090_1410320823360191_2052596759209340931_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=53a332&_nc_ohc=19yCIq0WApkQ7kNvwH8W2rq&_nc_oc=AdnymTI0EBSYIW9m7lq4Q_Q9pSRyXitVeWKGzcyH_0i1gQOs9IHUzpSBiOG3Tui9o24&_nc_zt=23&_nc_ht=scontent.fceb9-1.fna&_nc_gid=7qYo8uoTYaVnR-eVu6kFHg&_nc_ss=8&oh=00_AfzKvACOf53H92MsTfRMFw291ahK-3qqGHuv451hHF7hTg&oe=69B728D2"
+            src="https://scontent.fmnl17-2.fna.fbcdn.net/v/t39.30808-6/475261090_1410320823360191_2052596759209340931_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=53a332&_nc_ohc=hZbVZ-vUhPsQ7kNvwE8fnBM&_nc_oc=AdoxjyJ9ZpVrVwGIf3BmYhLpN7kV8R3UgwQG9aqIIZSydjNgmj1eKIBFPxCym6LR4TA&_nc_zt=23&_nc_ht=scontent.fmnl17-2.fna&_nc_gid=RGpQUIRKTZ5U79EGEGIY_Q&_nc_ss=7a3a8&oh=00_Af3IrDAIaCrqKgKDI069wrBFEIhtPRsunZqItXl_NVcqZA&oe=69D3F192"
             alt="Gian Lagahit"
             style={{
               width: "350px",
